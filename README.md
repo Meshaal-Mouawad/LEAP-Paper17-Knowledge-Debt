@@ -48,3 +48,11 @@ The generator writes the artwork in SVG, PDF and EPS along with the exact source
 ## Cite the replication materials
 
 Mouawad, Meshaal Obaid. *Governing Knowledge Debt: Approval Timing, Cost Allocation and Shared Knowledge Reuse — Replication Materials*. Scientific baseline v0.9. See [CITATION.cff](CITATION.cff).
+
+## Publication Status
+
+Submitted to the Journal of Knowledge Management
+(Emerald Publishing) on 28 November 2026.
+
+- [Publication status](PUBLICATION_STATUS.md)
+- [Harvard Dataverse replication data](https://doi.org/10.7910/DVN/SA0VKJ)
