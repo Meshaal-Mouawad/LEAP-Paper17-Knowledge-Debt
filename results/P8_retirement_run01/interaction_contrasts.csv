@@ -1,0 +1,10 @@
+case_id,metric,representative,all_optima_lower,all_optima_upper,direction
+efficient_retirement_low_reconstruction,total_physical_effort,6,-15,6,tie_sensitive
+efficient_retirement_low_reconstruction,owner_account,3/5,3/5,3/5,positive
+efficient_retirement_low_reconstruction,avoided_reconstruction_effort,0,-9,0,tie_sensitive
+efficient_retirement_low_reconstruction,shared_qualified_uses,0,-9,0,tie_sensitive
+efficient_retirement_low_reconstruction,private_fallback_uses,0,0,9,tie_sensitive
+efficient_retirement_low_reconstruction,reconstruction_groups,0,0,9,tie_sensitive
+efficient_retirement_low_reconstruction,unmet_uses,0,0,0,zero
+efficient_retirement_low_reconstruction,shared_maintenance_overdue_time,0,0,0,zero
+efficient_retirement_low_reconstruction,open_shared_maintenance_scope_tasks_at_horizon,0,0,0,zero

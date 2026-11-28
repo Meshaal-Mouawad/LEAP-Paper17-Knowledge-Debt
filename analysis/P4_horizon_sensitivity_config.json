@@ -1,0 +1,1672 @@
+{
+  "schema_version": "1.0",
+  "quantity_status": "synthetic_design_inputs",
+  "information_regime": "complete_announced_schedule",
+  "horizon_assumption": "constructed_terminal_demand_zero_continuation_value",
+  "origin_invariance_pairs": [],
+  "diagnostic_pairs": [],
+  "cases": [
+    {
+      "id": "retirement_3_epochs",
+      "origin": "mixed",
+      "units": [
+        "A",
+        "B",
+        "C"
+      ],
+      "owner": "A",
+      "F1_charge_shares": {
+        "A": "1/10",
+        "B": "9/20",
+        "C": "9/20"
+      },
+      "charge_budgets": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "physical_capacities": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "total_resource_envelope": "10000",
+      "reviewer": {
+        "unit": "C",
+        "competence_id": "qualified_review_team",
+        "service_time": "1",
+        "calendar": [
+          [
+            "0",
+            "40"
+          ]
+        ]
+      },
+      "routes": {
+        "Q0": {
+          "administrative_wait": "3",
+          "coordination_effort": "0",
+          "coordination_performer": "A"
+        },
+        "Q1": {
+          "administrative_wait": "0",
+          "coordination_effort": "2",
+          "coordination_performer": "B"
+        }
+      },
+      "epochs": [
+        {
+          "source_version": "v1",
+          "start": "0",
+          "end": "10",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v1_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            }
+          ]
+        },
+        {
+          "source_version": "v2",
+          "start": "10",
+          "end": "20",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v2_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            }
+          ]
+        },
+        {
+          "source_version": "v3",
+          "start": "20",
+          "end": "30",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v3_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement_4_epochs",
+      "origin": "mixed",
+      "units": [
+        "A",
+        "B",
+        "C"
+      ],
+      "owner": "A",
+      "F1_charge_shares": {
+        "A": "1/10",
+        "B": "9/20",
+        "C": "9/20"
+      },
+      "charge_budgets": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "physical_capacities": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "total_resource_envelope": "10000",
+      "reviewer": {
+        "unit": "C",
+        "competence_id": "qualified_review_team",
+        "service_time": "1",
+        "calendar": [
+          [
+            "0",
+            "50"
+          ]
+        ]
+      },
+      "routes": {
+        "Q0": {
+          "administrative_wait": "3",
+          "coordination_effort": "0",
+          "coordination_performer": "A"
+        },
+        "Q1": {
+          "administrative_wait": "0",
+          "coordination_effort": "2",
+          "coordination_performer": "B"
+        }
+      },
+      "epochs": [
+        {
+          "source_version": "v1",
+          "start": "0",
+          "end": "10",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v1_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            }
+          ]
+        },
+        {
+          "source_version": "v2",
+          "start": "10",
+          "end": "20",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v2_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            }
+          ]
+        },
+        {
+          "source_version": "v3",
+          "start": "20",
+          "end": "30",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v3_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            }
+          ]
+        },
+        {
+          "source_version": "v4",
+          "start": "30",
+          "end": "40",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v4_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            },
+            {
+              "id": "v4_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            },
+            {
+              "id": "v4_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement_5_epochs",
+      "origin": "mixed",
+      "units": [
+        "A",
+        "B",
+        "C"
+      ],
+      "owner": "A",
+      "F1_charge_shares": {
+        "A": "1/10",
+        "B": "9/20",
+        "C": "9/20"
+      },
+      "charge_budgets": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "physical_capacities": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "total_resource_envelope": "10000",
+      "reviewer": {
+        "unit": "C",
+        "competence_id": "qualified_review_team",
+        "service_time": "1",
+        "calendar": [
+          [
+            "0",
+            "60"
+          ]
+        ]
+      },
+      "routes": {
+        "Q0": {
+          "administrative_wait": "3",
+          "coordination_effort": "0",
+          "coordination_performer": "A"
+        },
+        "Q1": {
+          "administrative_wait": "0",
+          "coordination_effort": "2",
+          "coordination_performer": "B"
+        }
+      },
+      "epochs": [
+        {
+          "source_version": "v1",
+          "start": "0",
+          "end": "10",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v1_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            }
+          ]
+        },
+        {
+          "source_version": "v2",
+          "start": "10",
+          "end": "20",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v2_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            }
+          ]
+        },
+        {
+          "source_version": "v3",
+          "start": "20",
+          "end": "30",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v3_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            }
+          ]
+        },
+        {
+          "source_version": "v4",
+          "start": "30",
+          "end": "40",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v4_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            },
+            {
+              "id": "v4_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            },
+            {
+              "id": "v4_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            }
+          ]
+        },
+        {
+          "source_version": "v5",
+          "start": "40",
+          "end": "50",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v5_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "48"
+            },
+            {
+              "id": "v5_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "48"
+            },
+            {
+              "id": "v5_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "48"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement_6_epochs",
+      "origin": "mixed",
+      "units": [
+        "A",
+        "B",
+        "C"
+      ],
+      "owner": "A",
+      "F1_charge_shares": {
+        "A": "1/10",
+        "B": "9/20",
+        "C": "9/20"
+      },
+      "charge_budgets": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "physical_capacities": {
+        "A": "1000",
+        "B": "1000",
+        "C": "1000"
+      },
+      "total_resource_envelope": "10000",
+      "reviewer": {
+        "unit": "C",
+        "competence_id": "qualified_review_team",
+        "service_time": "1",
+        "calendar": [
+          [
+            "0",
+            "70"
+          ]
+        ]
+      },
+      "routes": {
+        "Q0": {
+          "administrative_wait": "3",
+          "coordination_effort": "0",
+          "coordination_performer": "A"
+        },
+        "Q1": {
+          "administrative_wait": "0",
+          "coordination_effort": "2",
+          "coordination_performer": "B"
+        }
+      },
+      "epochs": [
+        {
+          "source_version": "v1",
+          "start": "0",
+          "end": "10",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v1_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            },
+            {
+              "id": "v1_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "8"
+            }
+          ]
+        },
+        {
+          "source_version": "v2",
+          "start": "10",
+          "end": "20",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v2_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            },
+            {
+              "id": "v2_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "18"
+            }
+          ]
+        },
+        {
+          "source_version": "v3",
+          "start": "20",
+          "end": "30",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v3_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            },
+            {
+              "id": "v3_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "28"
+            }
+          ]
+        },
+        {
+          "source_version": "v4",
+          "start": "30",
+          "end": "40",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v4_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            },
+            {
+              "id": "v4_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            },
+            {
+              "id": "v4_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "38"
+            }
+          ]
+        },
+        {
+          "source_version": "v5",
+          "start": "40",
+          "end": "50",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v5_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "48"
+            },
+            {
+              "id": "v5_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "48"
+            },
+            {
+              "id": "v5_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "48"
+            }
+          ]
+        },
+        {
+          "source_version": "v6",
+          "start": "50",
+          "end": "60",
+          "repair_duration": "2",
+          "assessment_outcome": "repair_required",
+          "active_costs": {
+            "monitoring": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "assessment": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "repair_costs": {
+            "mapping": {
+              "effort": "1",
+              "performer": "A"
+            },
+            "repair": {
+              "effort": "5",
+              "performer": "A"
+            },
+            "evidence_review": {
+              "effort": "1",
+              "performer": "C"
+            }
+          },
+          "retirement_cost": {
+            "effort": "1",
+            "performer": "A"
+          },
+          "reconstruction_groups": [
+            {
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for A",
+              "reconstruction_effort": "1",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for B",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            },
+            {
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "evidence_requirement": "current definition and rationale for C",
+              "reconstruction_effort": "10",
+              "shared_support": true,
+              "fallback_support": true
+            }
+          ],
+          "demands": [
+            {
+              "id": "v6_A_1",
+              "unit": "A",
+              "context_group": "KPI_definition",
+              "deadline": "58"
+            },
+            {
+              "id": "v6_B_1",
+              "unit": "B",
+              "context_group": "KPI_definition",
+              "deadline": "58"
+            },
+            {
+              "id": "v6_C_1",
+              "unit": "C",
+              "context_group": "KPI_definition",
+              "deadline": "58"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

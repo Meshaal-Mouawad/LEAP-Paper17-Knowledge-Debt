@@ -1,0 +1,25 @@
+{
+  "scaffold_version": "P3-scaffold-0.1",
+  "config_sha256": "d22ac8603c83e4816892513d29e02bcbc6f607e6a36c597f96d7239b492aa3ba",
+  "script_sha256": "47eb14c12df219bfe1c80310f59de10ba66aaa6435962e303f744ccb2cd203f5",
+  "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "execution_timestamp_utc": "2026-11-27T16:38:06.210333+00:00",
+  "quantity_status": "synthetic_design_inputs",
+  "information_regime": "complete_announced_schedule",
+  "horizon_assumption": "constructed_terminal_demand_zero_continuation_value",
+  "command_arguments": [
+    "--config",
+    "analysis/P8_efficient_retirement_config.json",
+    "--execute",
+    "--output",
+    "results/P8_retirement_run01"
+  ],
+  "status": "execution_complete",
+  "case_count": 1,
+  "outputs": [
+    "results.json",
+    "cell_results.csv",
+    "interaction_contrasts.csv",
+    "plan_event_ledger.csv"
+  ]
+}

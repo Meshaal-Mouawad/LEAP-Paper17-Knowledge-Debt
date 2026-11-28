@@ -1,0 +1,17 @@
+case_id,cell,plan_id,optimal_plan_count,pooled_minimum_effort,effort_gap_to_pooled,total_physical_effort,owner_account,avoided_reconstruction_effort,shared_qualified_uses,private_fallback_uses,reconstruction_groups,unmet_uses,shared_maintenance_overdue_time,open_shared_maintenance_scope_tasks_at_horizon
+retirement_3_epochs,F0Q0,retire|archived|archived,1,27,39,66,6,0,0,9,9,0,0,0
+retirement_3_epochs,F0Q1,retire|archived|archived,1,33,33,66,6,0,0,9,9,0,0,0
+retirement_3_epochs,F1Q0,repair|repair|repair,1,27,0,27,27/10,63,9,0,0,0,0,0
+retirement_3_epochs,F1Q1,repair|repair|repair,2,33,0,33,33/10,63,9,0,0,0,0,0
+retirement_4_epochs,F0Q0,retire|archived|archived|archived,1,36,51,87,7,0,0,12,12,0,0,0
+retirement_4_epochs,F0Q1,retire|archived|archived|archived,1,44,43,87,7,0,0,12,12,0,0,0
+retirement_4_epochs,F1Q0,repair|repair|repair|repair,1,36,0,36,18/5,84,12,0,0,0,0,0
+retirement_4_epochs,F1Q1,retire|archived|archived|archived,1,44,43,87,43/10,0,0,12,12,0,0,0
+retirement_5_epochs,F0Q0,retire|archived|archived|archived|archived,1,45,63,108,8,0,0,15,15,0,0,0
+retirement_5_epochs,F0Q1,retire|archived|archived|archived|archived,1,55,53,108,8,0,0,15,15,0,0,0
+retirement_5_epochs,F1Q0,repair|repair|repair|repair|repair,1,45,0,45,9/2,105,15,0,0,0,0,0
+retirement_5_epochs,F1Q1,retire|archived|archived|archived|archived,1,55,53,108,53/10,0,0,15,15,0,0,0
+retirement_6_epochs,F0Q0,retire|archived|archived|archived|archived|archived,1,54,75,129,9,0,0,18,18,0,0,0
+retirement_6_epochs,F0Q1,retire|archived|archived|archived|archived|archived,1,66,63,129,9,0,0,18,18,0,0,0
+retirement_6_epochs,F1Q0,repair|repair|repair|repair|repair|repair,1,54,0,54,27/5,126,18,0,0,0,0,0
+retirement_6_epochs,F1Q1,retire|archived|archived|archived|archived|archived,1,66,63,129,63/10,0,0,18,18,0,0,0

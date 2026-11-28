@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite these replication materials when using the model, data or figures."
+title: "Governing Knowledge Debt: Approval Timing, Cost Allocation and Shared Knowledge Reuse — Replication Materials"
+type: software
+authors:
+  - family-names: Mouawad
+    given-names: Meshaal Obaid
+    affiliation: "Mississippi State University"
+    orcid: "https://orcid.org/0000-0002-1152-8324"
+version: "0.9"
+repository-code: "https://github.com/Meshaal-Mouawad/LEAP-Paper17-Knowledge-Debt"
