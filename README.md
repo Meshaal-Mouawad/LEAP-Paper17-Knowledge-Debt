@@ -24,7 +24,26 @@ python analysis/P8_verify_retirement.py
 
 Each run generates an exhaustive results JSON, a cell summary CSV, an interaction contrast CSV, an event ledger CSV and an execution manifest. The cell summaries, contrast tables and original run manifests are included for inspection. The simulator regenerates the exhaustive results and event ledgers locally. Values such as `33/10` are exact rational numbers.
 
-`verify_outputs.py` checks all twelve deterministic outputs against the archived SHA-256 values in `expected_outputs.sha256` and verifies the six included reference tables. The independent retirement checker reconstructs costs using exact rational arithmetic and checks the candidate plans, event reconciliation, optima and contrast bounds.
+`verify_outputs.py` checks all twelve deterministic outputs against the archived SHA-256 values in `expected_outputs.sha256` and verifies the six included reference tables. The original v0.9 scientific archive has SHA-256 `7f80d89ae50362eaa1c690b51a40c81e7f98c2675360d2a36eb61c0f34f833a6`. The independent retirement checker reconstructs costs using exact rational arithmetic and checks the candidate plans, event reconciliation, optima and contrast bounds.
+
+## Inspect and regenerate the figures
+
+| Manuscript figure | Editable artwork | Exact values |
+| --- | --- | --- |
+| 1. Approval timing and attainable knowledge reuse | [SVG](figures/Fig1_Approval_timing.svg) | [CSV](figures/Fig1_source_values.csv) |
+| 2. Repair–deferral decision regions | [SVG](figures/Fig2_Decision_regions.svg) | [CSV](figures/Fig2_source_values.csv) |
+| 3. Retirement preferences and workload across version windows | [SVG](figures/Fig3_Planning_horizon.svg) | [CSV](figures/Fig3_source_values.csv) |
+
+The [captions and alternative text](figures/CAPTIONS.md) describe each figure. Figure 2 represents the sign conditions in Equations (4) and (5). Figures 1 and 3 use primary and continuation results, respectively. The generator verifies the input hashes before drawing the figures.
+
+Install the Liberation Sans font and the figure requirements. After reproducing the scientific results, run:
+
+```sh
+python -m pip install -r requirements-figures.txt
+python figures/generate_figures.py --results-root rerun
+```
+
+The generator writes the artwork in SVG, PDF and EPS along with the exact source tables to `rerun/figures/`. [Figure verification metadata](figures/source_verification.json) records the hashes of the inputs, generator, fonts and exported files.
 
 ## Cite the replication materials
 

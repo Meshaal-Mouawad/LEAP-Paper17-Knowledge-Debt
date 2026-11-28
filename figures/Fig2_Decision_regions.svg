@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="455pt" height="194pt" viewBox="0 0 455 194" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Scientific figure generator</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 194 
+L 455 194 
+L 455 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 100 55 
+L 220 55 
+L 220 93 
+L 100 93 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4e5d9"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 220 55 
+L 330 55 
+L 330 93 
+L 220 93 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4f6f6"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 330 55 
+L 451 55 
+L 451 93 
+L 330 93 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #e2eff1"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 100 93 
+L 220 93 
+L 220 131 
+L 100 131 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4f6f6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 220 93 
+L 330 93 
+L 330 131 
+L 220 131 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4f6f6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 330 93 
+L 451 93 
+L 451 131 
+L 330 131 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4f6f6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 100 131 
+L 220 131 
+L 220 169 
+L 100 169 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #e2eff1"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 220 131 
+L 330 131 
+L 330 169 
+L 220 169 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4f6f6"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 330 131 
+L 451 131 
+L 451 169 
+L 330 169 
+z
+" clip-path="url(#pc9fae73f99)" style="fill: #f4e5d9"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 100 19 
+L 451 19 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.65"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 100 55 
+L 451 55 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 100 93 
+L 451 93 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 100 131 
+L 451 131 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 100 169 
+L 451 169 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 100 55 
+L 100 169 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 220 55 
+L 220 169 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 330 55 
+L 330 169 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 451 55 
+L 451 169 
+" clip-path="url(#pc9fae73f99)" style="fill: none; stroke: #9dacb1; stroke-width: 0.55"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.2px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="275.5" y="11.87175" transform="rotate(-0 275.5 11.87175)">Organization-wide work</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="160" y="33.689375" transform="rotate(-0 160 33.689375)">Repair</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #425761" x="160" y="46.430781" transform="rotate(-0 160 46.430781)">ΔE &lt; 0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="275" y="33.689375" transform="rotate(-0 275 33.689375)">Tie</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #425761" x="275" y="46.430781" transform="rotate(-0 275 46.430781)">ΔE = 0</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 10.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="390.5" y="33.689375" transform="rotate(-0 390.5 33.689375)">Defer</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #425761" x="390.5" y="46.430781" transform="rotate(-0 390.5 46.430781)">ΔE &gt; 0</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10.6px; font-family: 'Liberation Sans'; text-anchor: start; fill: #192b35" x="5" y="41.741094" transform="rotate(-0 5 41.741094)">Owner account</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Liberation Sans'; text-anchor: start; fill: #192b35" x="5" y="70.637656" transform="rotate(-0 5 70.637656)">Defer</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: start; fill: #425761" x="5" y="83.430781" transform="rotate(-0 5 83.430781)">ΔJₒ &gt; 0</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="160" y="76.715234" transform="rotate(-0 160 76.715234)">Under-maintenance</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(248.353203 71.606716)">Owner alone</text>
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(243.133266 81.254847)">prefers deferral</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="390.5" y="76.692266" transform="rotate(-0 390.5 76.692266)">Aligned deferral</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Liberation Sans'; text-anchor: start; fill: #192b35" x="5" y="108.637656" transform="rotate(-0 5 108.637656)">Tie</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: start; fill: #425761" x="5" y="121.430781" transform="rotate(-0 5 121.430781)">ΔJₒ = 0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(120.548641 109.606716)">Organization alone</text>
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(132.052625 119.254847)">prefers repair</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="275" y="114.430781" transform="rotate(-0 275 114.430781)">Both tie</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(351.048641 109.606716)">Organization alone</text>
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(358.633266 119.254847)">prefers deferral</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 10.2px; font-family: 'Liberation Sans'; text-anchor: start; fill: #192b35" x="5" y="146.637656" transform="rotate(-0 5 146.637656)">Repair</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; text-anchor: start; fill: #425761" x="5" y="159.430781" transform="rotate(-0 5 159.430781)">ΔJₒ &lt; 0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="160" y="152.692266" transform="rotate(-0 160 152.692266)">Aligned repair</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(248.353203 147.606716)">Owner alone</text>
+    <text style="font-size: 9.4px; font-family: 'Liberation Sans'; fill: #192b35" transform="translate(247.052625 157.254847)">prefers repair</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192b35" x="390.5" y="152.715234" transform="rotate(-0 390.5 152.715234)">Over-maintenance</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #192b35" x="5" y="186.404922" transform="rotate(-0 5 186.404922)">Differences are repair minus deferral in modeled work units.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc9fae73f99">
+   <rect x="0" y="0" width="455" height="194"/>
+  </clipPath>
+ </defs>
+</svg>

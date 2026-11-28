@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "inputs_sha256": {
+    "analysis/scenarios.json": "bbb19692c84761eaa350d91f5c2eb63405eccfa55ab5a97a7b656a4df2e02909",
+    "results/P4_run01/results.json": "3e55d33b9f1c9e11cb4c77f657b6f30d05b0ad9bdc878895aecb6b682c7d6e39",
+    "analysis/P4_horizon_sensitivity_config.json": "6519a677224ea5d8b4de4597bfc132d2c6181d6e54fbe45a26f0858b181f3444",
+    "results/P4_horizon_run01/results.json": "054265bd8d3c25fdca51e02f87d11f2339a97d554e6bfd5658d2d98524305188"
+  },
+  "generator_sha256": "a971bf83ef9352976cbae13f67e87c33e81a356c7a4b2a7ba609611f03d0bcfe",
+  "matplotlib": "3.10.8",
+  "freetype": "2.6.1",
+  "fonts_sha256": {
+    "LiberationSans-Regular.ttf": "bade59d822652f76e6941aa87b40a87c13d1cc70db98ededb5011127efafd1d3",
+    "LiberationSans-Bold.ttf": "1b5f2da6f4cadce4c05b9ecebe3a6fcd374eb95ae443605e799f4c3287978939"
+  },
+  "outputs_sha256": {
+    "Fig1_source_values.csv": "b81d3a6befc67778e5efd4627ddedd384891bbf7710cb9b985cd125d23cf63a7",
+    "Fig1_Approval_timing.pdf": "c4e07974f60d5315d3b2b0dd57e5dbf289339c710fcfe008725fd6510388709b",
+    "Fig1_Approval_timing.eps": "6d0b0f6561c932a1e117c74f6ecb013c073d00c62d24b37e8606652ed0fae12c",
+    "Fig1_Approval_timing.svg": "cfc0b2131c607ed7510ac3fccef73d39725480805198507e9808848bcf453bd9",
+    "Fig2_source_values.csv": "6e40e2ee6ba60b1f3b77ef9bb3068b963304ae648b0ce6b91fc4bbc681ba4196",
+    "Fig2_Decision_regions.pdf": "f7bad1ab7139545765415dc093a276fbd34bbba331ce933ee2c8ca29c539c11e",
+    "Fig2_Decision_regions.eps": "1c8f388e19823cbd167e6b845264705668b577e32351ad29f088021639d46d9e",
+    "Fig2_Decision_regions.svg": "4d095facda0bca85561c616397343b1571cc31a3cbc75656ddd8a2ae7ef399c8",
+    "Fig3_source_values.csv": "1cdf666ff0e6ef3e7024c15eba87455069a6dcff89db59129e4ae891d1b7b8ec",
+    "Fig3_Planning_horizon.pdf": "6731b9c02c90d4d97a4e8b3063b2fb4395829d6cd4edfc739b16a3197a69dd42",
+    "Fig3_Planning_horizon.eps": "85d804f638f575fe0267e89638037f1582846618edc6633cb14cdedd2242ef4b",
+    "Fig3_Planning_horizon.svg": "3dd3cc4e268b3240f6f21bd4ff9f276796e69a8e68b82458a63c3d3d032200c5"
+  },
+  "figure1": "Cross-checked start/review/approval events, fulfillment paths and avoided reconstruction for both routes.",
+  "figure2": "Three signs for each objective give four strict combinations and five exact-equality combinations.",
+  "figure3": "Recomputed both complete argmin sets over all F1Q1 plans for each of four horizons."
+}

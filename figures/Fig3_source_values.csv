@@ -1,0 +1,5 @@
+windows,repair_owner_account,retire_owner_account,repair_total_work,retire_total_work,owner_optimal_repair,owner_optimal_retirement,pooled_minimum
+3,33/10,33/10,33,66,True,True,33
+4,22/5,43/10,44,87,False,True,44
+5,11/2,53/10,55,108,False,True,55
+6,33/5,63/10,66,129,False,True,66

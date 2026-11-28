@@ -1,0 +1,10 @@
+owner_sign,organization_sign,owner_preference,organization_preference,outcome
+positive,negative,deferral,repair,Under-maintenance
+positive,zero,deferral,tie,Owner alone prefers deferral
+positive,positive,deferral,deferral,Aligned deferral
+zero,negative,tie,repair,Organization alone prefers repair
+zero,zero,tie,tie,Both tie
+zero,positive,tie,deferral,Organization alone prefers deferral
+negative,negative,repair,repair,Aligned repair
+negative,zero,repair,tie,Owner alone prefers repair
+negative,positive,repair,deferral,Over-maintenance
